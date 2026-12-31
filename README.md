@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/4c306573-2499-45d6-96d4-d81eced1429f
+https://github.com/user-attachments/assets/e5758bc5-b2ce-4f8e-9f56-5b21d2da2538
 
 A solo-built, two-player real-time Hanafuda web game with rematches. The game rules live in a Firebase-independent TypeScript reducer, while Firebase Functions and Firestore handle validation and shared game state. Local development uses Firebase Emulator.
 友達と2人で遊ぶ、HP制のリアルタイム花札Webゲームです。1試合を遊び、終了後は同じ部屋で再戦できます。React/Vite、Firebase Callable Functions v2、Firestore、匿名Authで構成し、ゲームルールはFirebase非依存の純粋TypeScript Reducerに分離しています。
